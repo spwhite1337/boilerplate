@@ -24,7 +24,8 @@ sudo chmod +x /usr/local/bin/docker-compose
 
 ```
 
-- Stop it all: `sudo docker system prune -a`
+- Stop containers `sudo docker stop backend frontend` or `sudo docker stop $(sudo docker ps -a)`
+- Remove all stopped containers: `sudo docker system prune -a`
 
 ### SSH
 
